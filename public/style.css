@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 30px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* 🔐 Auth Box */
+.auth-box {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.auth-box h2 { margin-bottom: 20px; color: #1877f2; }
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #1877f2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover { background-color: #166fe5; }
+
+/* 📢 Main Feed */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+header h1 { color: #1877f2; font-size: 24px; }
+.logout-btn { width: auto; padding: 6px 12px; background-color: #e4e6eb; color: #050505; }
+.logout-btn:hover { background-color: #d8dadf; }
+
+.feed-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* 📜 Post Card */
+.post-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.post-header { font-weight: bold; color: #1c1e21; margin-bottom: 10px; }
+.post-time { font-size: 12px; color: #65676b; font-weight: normal; }
+.post-content { font-size: 16px; line-height: 1.5; margin-bottom: 12px; }
+.post-card img { width: 100%; max-height: 350px; object-fit: cover; border-radius: 6px; margin-bottom: 10px; }
+
+/* 💬 Comment Section */
+.comment-section {
+    border-top: 1px solid #e4e6eb;
+    padding-top: 10px;
+    margin-top: 10px;
+}
+.comment { font-size: 14px; background: #f0f2f5; padding: 8px; border-radius: 6px; margin-bottom: 5px; }
+.comment b { color: #1c1e21; }
+.comment-input-box { display: flex; gap: 10px; margin-top: 10px; }
+.comment-input-box input { margin: 0; padding: 8px; }
+.comment-input-box button { width: auto; padding: 0 15px; font-size: 14px; }

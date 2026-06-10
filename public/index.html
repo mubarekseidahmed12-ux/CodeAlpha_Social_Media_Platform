@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muba Social Network</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="auth-container" class="container">
+        <div class="auth-box" id="login-box">
+            <h2>ወደ Muba-Social ይግቡ 🔑</h2>
+            <input type="email" id="login-email" placeholder="ኢሜይል">
+            <input type="password" id="login-password" placeholder="የይለፍ ቃል">
+            <button onclick="loginUser()">ግባ</button>
+            <p>አካውንት የለዎትም? <span onclick="toggleAuthForm(false)" style="color: #1877f2; cursor: pointer; font-weight: bold;">እዚህ ይመዝገቡ</span></p>
+        </div>
+
+        <div class="auth-box hidden" id="register-box">
+            <h2>አዲስ አካውንት ይፍጠሩ 👤</h2>
+            <input type="text" id="reg-username" placeholder="የመጠቀሚያ ስም (Username)">
+            <input type="email" id="reg-email" placeholder="ኢሜይል">
+            <input type="password" id="reg-password" placeholder="የይለፍ ቃል">
+            <button onclick="registerUser()">ተመዝገብ</button>
+            <p>አካውንት አለዎት? <span onclick="toggleAuthForm(true)" style="color: #1877f2; cursor: pointer; font-weight: bold;">እዚህ ይግቡ</span></p>
+        </div>
+    </div>
+
+    <div id="main-container" class="container hidden">
+        <header>
+            <h1>Muba Social 🚀</h1>
+            <div class="user-info">
+                <span id="welcome-user">ሰላም፣ </span>
+                <button onclick="logoutUser()" class="logout-btn">ውጣ</button>
+            </div>
+        </header>
+
+        <div class="feed-box">
+            <h3>አዲስ ምን አዲስ ነገር አለ? 📝</h3>
+            <textarea id="post-content" placeholder="ሀሳብዎን እዚህ ይጻፉ..."></textarea>
+            <input type="text" id="post-image" placeholder="የምስል ሊንክ (ካለዎት - Optional)">
+            <button onclick="createPost()">ፖስት አድርግ 📢</button>
+        </div>
+
+        <div id="posts-feed">
+            </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
